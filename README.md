@@ -1,17 +1,40 @@
-[![MasterHead](https://preview.redd.it/thj41ymmh0351.gif?width=1041&format=mp4&v=enabled&s=e900fd279eb3b4371d17c6aa1302dd14863096b4)]
-<h1 align="center">Hi 👋, I'm Prakhar</h1>
-<h3 align="center">Passionate Fullstack Developer | Crafting Innovative Web Solutions | India</h3>
- <img src="https://user-images.githubusercontent.com/74038190/235224431-e8c8c12e-6826-47f1-89fb-2ddad83b3abf.gif" alt="coding" width="400">
+# Prakhar Bansal
 
-- 💬 Ask me about **react , javascript and java**
+**Software Engineer (SDE-2) at [Growthz](https://growthz.ai)** · Backend, AI systems & cloud infrastructure · India
 
-- 📫 How to reach me **prakharb56@gmail.com**
+I build products end to end, from user research and UI through AI pipelines to production infrastructure on AWS and GCP. Most of my work is on decision engines, ad-platform data, and LLM-powered products. I like problems where the right answer isn't obvious and getting it wrong is expensive.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/prakharb__" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="prakharb__" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/pb3031" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="pb3031" height="30" width="40" /></a>
-</p>
+[Portfolio](https://prakhar.is-a.dev) · [LinkedIn](https://www.linkedin.com/in/prakhar-bansal-dev/) · [Résumé](https://prakhar.is-a.dev/resume.pdf) · [prakharb56@gmail.com](mailto:prakharb56@gmail.com)
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original-wordmark.svg" alt="angularjs" width="40" height="40"/> </a> <a href="https://babeljs.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/babeljs/babeljs-icon.svg" alt="babel" width="40" height="40"/> </a> <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://pugjs.org" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/pug.svg" alt="pug" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://webpack.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/d00d0969292a6569d45b06d3f350f463a0107b0d/icons/webpack/webpack-original-wordmark.svg" alt="webpack" width="40" height="40"/> </a> </p>
+---
+
+### What I'm working on
+
+- **Thrive**: a CPA-optimization decision engine I built and run solo (~40k lines, Python/FastAPI). It has rule families you can test independently, a resolver for conflicts between levers, and an audit trail for every recommendation. An ML and optimization layer (LightGBM CVR models plus a PuLP linear program) sits on top, and it falls back to deterministic rules when there isn't enough data.
+- **Wildcard**: the ad-platform integration layer, where I'm the #2 contributor in a 9-person repo. I've integrated 7 platforms end to end: Apple Search Ads, Amazon, Reddit, Snapchat, LinkedIn, Meta and Bing. That includes a full-funnel service that joins ASA, AppsFlyer and SKAN data.
+- **Video ad pipeline**: a serverless pipeline on GCP Cloud Run and Cloudflare R2 that produces about 1,000 videos a day for a client with nine-figure annual Meta ad spend. It spreads the work across 10 Business Managers and 60 ad accounts, and backs off automatically when Meta's rate limits get close.
+- **Infrastructure**: AWS (ECS Fargate, RDS, S3) provisioned with Pulumi. I cut AWS spend by about 30% while keeping 99% uptime.
+
+### Products
+
+| Product | What it does | Stack |
+|---|---|---|
+| [**rightcontent.ai**](https://rightcontent.ai) | Turns a URL and keywords into content written for 6 channels (Reddit, Instagram, Amazon A+, LinkedIn, X, blogs), with one-click publishing. I'm the sole engineer and designer. | Next.js, Python, LLMs, AWS |
+| [**growthz.ai**](https://growthz.ai) | Marketing automation from start to finish: site scraping, AI-generated ad creatives that match the brand, campaign management, and analytics across Meta, Google Ads, DV360, LinkedIn, Reddit and ASA. | Python, LLMs, Next.js, AWS |
+
+### Tech
+
+**Languages:** Python · TypeScript · JavaScript · Java · SQL
+**Backend:** FastAPI · NestJS · Node.js · SQLAlchemy · Prisma · GraphQL
+**Frontend:** Next.js · React · React Native · Tailwind CSS
+**Data & ML:** Postgres · DuckDB · Parquet · pandas · LightGBM · PuLP / OR-Tools · LLM pipelines
+**Cloud & Infra:** AWS (ECS Fargate, RDS, S3, SQS, Lambda) · GCP (Cloud Run, Cloud Tasks, Cloud SQL) · Cloudflare R2 · Pulumi · Docker · GitHub Actions
+
+### Previously
+
+- **Mindcase**, AI Full Stack Developer Intern (2024): migrated the backend from Supabase to Azure with Prisma, and worked on GenAI document generation.
+- **Avanti Fellows**, Software Developer Intern (2023–24): built a quiz creator and a college predictor in Next.js.
+- **Google Summer of Code, JdeRobot** (2023): built a cross-platform Electron desktop app with a Dockerized backend.
+
+**Recognition:** Winner of Smart India Hackathon 2023 · Winner of Solving for India Hackathon 2023 (Google Cloud × AMD × GFG) · Code 4 GovTech 2023 cohort
+**Education:** B.Tech in Computer Science, SRM Institute of Science and Technology (2024)
