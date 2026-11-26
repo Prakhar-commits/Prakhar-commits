@@ -1,40 +1,40 @@
-# Prakhar Bansal
+## Hey, I'm Prakhar 👋
 
-**Software Engineer (SDE-2) at [Growthz](https://growthz.ai)** · Backend, AI systems & cloud infrastructure · India
+I'm a software engineer at [Growthz](https://growthz.ai). I tend to own a product all the way: I talk to the people using it, design the screens, build the backend and AI pieces, and keep it running in the cloud afterward.
 
-I build products end to end, from user research and UI through AI pipelines to production infrastructure on AWS and GCP. Most of my work is on decision engines, ad-platform data, and LLM-powered products. I like problems where the right answer isn't obvious and getting it wrong is expensive.
+The problems I enjoy most don't have an obvious answer, and getting them wrong costs real money. At work that usually means figuring out where an ad budget should go, why a campaign stopped converting, or how to push a thousand videos a day through an API that would rather you didn't.
 
-[Portfolio](https://prakhar.is-a.dev) · [LinkedIn](https://www.linkedin.com/in/prakhar-bansal-dev/) · [Résumé](https://prakhar.is-a.dev/resume.pdf) · [prakharb56@gmail.com](mailto:prakharb56@gmail.com)
+### Things I've been building lately
 
----
+**Thrive**: a decision engine that tells marketers what to change in their campaigns and why. I've built it alone, so every bug is mine too. It started as plain rules, and now an ML model and a small optimizer sit on top. Whenever the model isn't confident, it falls back to the rules. I care a lot about that part. A system that knows when to say "I don't know" is worth more than a clever one.
 
-### What I'm working on
+**[rightcontent.ai](https://rightcontent.ai)**: give it a URL and it writes posts for Reddit, LinkedIn, Instagram, Amazon and more, each in the style that platform expects. I'm the only engineer and the designer, so the button colors are on me too.
 
-- **Thrive**: a CPA-optimization decision engine I built and run solo (~40k lines, Python/FastAPI). It has rule families you can test independently, a resolver for conflicts between levers, and an audit trail for every recommendation. An ML and optimization layer (LightGBM CVR models plus a PuLP linear program) sits on top, and it falls back to deterministic rules when there isn't enough data.
-- **Wildcard**: the ad-platform integration layer, where I'm the #2 contributor in a 9-person repo. I've integrated 7 platforms end to end: Apple Search Ads, Amazon, Reddit, Snapchat, LinkedIn, Meta and Bing. That includes a full-funnel service that joins ASA, AppsFlyer and SKAN data.
-- **Video ad pipeline**: a serverless pipeline on GCP Cloud Run and Cloudflare R2 that produces about 1,000 videos a day for a client with nine-figure annual Meta ad spend. It spreads the work across 10 Business Managers and 60 ad accounts, and backs off automatically when Meta's rate limits get close.
-- **Infrastructure**: AWS (ECS Fargate, RDS, S3) provisioned with Pulumi. I cut AWS spend by about 30% while keeping 99% uptime.
+**Plumbing for ad platforms**: I've connected seven ad platforms (Meta, Apple Search Ads, Amazon, Reddit, Snapchat, LinkedIn, Bing) into one pipeline. I now have strong opinions about how ad platforms do authentication, and I'm happy to share them.
 
-### Products
+**The cloud bill**: I got our AWS spend down by about 30% without taking anything down. One of my favorite kinds of win.
 
-| Product | What it does | Stack |
-|---|---|---|
-| [**rightcontent.ai**](https://rightcontent.ai) | Turns a URL and keywords into content written for 6 channels (Reddit, Instagram, Amazon A+, LinkedIn, X, blogs), with one-click publishing. I'm the sole engineer and designer. | Next.js, Python, LLMs, AWS |
-| [**growthz.ai**](https://growthz.ai) | Marketing automation from start to finish: site scraping, AI-generated ad creatives that match the brand, campaign management, and analytics across Meta, Google Ads, DV360, LinkedIn, Reddit and ASA. | Python, LLMs, Next.js, AWS |
+### How I like to work
 
-### Tech
+- Start with what's actually broken for the user before writing any code.
+- Make the boring path reliable before making the clever one.
+- If something makes a decision, record why it made it.
+- Ship it, watch it, fix it.
 
-**Languages:** Python · TypeScript · JavaScript · Java · SQL
-**Backend:** FastAPI · NestJS · Node.js · SQLAlchemy · Prisma · GraphQL
-**Frontend:** Next.js · React · React Native · Tailwind CSS
-**Data & ML:** Postgres · DuckDB · Parquet · pandas · LightGBM · PuLP / OR-Tools · LLM pipelines
-**Cloud & Infra:** AWS (ECS Fargate, RDS, S3, SQS, Lambda) · GCP (Cloud Run, Cloud Tasks, Cloud SQL) · Cloudflare R2 · Pulumi · Docker · GitHub Actions
+### Before this
 
-### Previously
+I did Google Summer of Code with JdeRobot, interned at Avanti Fellows and Mindcase, and won a couple of hackathons (Smart India Hackathon and Google's Solving for India) during my CS degree at SRM.
 
-- **Mindcase**, AI Full Stack Developer Intern (2024): migrated the backend from Supabase to Azure with Prisma, and worked on GenAI document generation.
-- **Avanti Fellows**, Software Developer Intern (2023–24): built a quiz creator and a college predictor in Next.js.
-- **Google Summer of Code, JdeRobot** (2023): built a cross-platform Electron desktop app with a Dockerized backend.
+### Tools I reach for
 
-**Recognition:** Winner of Smart India Hackathon 2023 · Winner of Solving for India Hackathon 2023 (Google Cloud × AMD × GFG) · Code 4 GovTech 2023 cohort
-**Education:** B.Tech in Computer Science, SRM Institute of Science and Technology (2024)
+Python and TypeScript most days. FastAPI and NestJS on the backend, Next.js and React on the front. Postgres and DuckDB for data. AWS and GCP, set up with Pulumi.
+
+<p>
+  <img src="https://skillicons.dev/icons?i=py,ts,fastapi,nestjs,nextjs,react,postgres,aws,gcp,docker&perline=10" alt="Tech I use" />
+</p>
+
+### Say hi
+
+I'm always up for talking about decision systems, ad tech, side projects, or why your Meta API calls keep getting rate-limited.
+
+[Portfolio](https://prakhar.is-a.dev) · [LinkedIn](https://www.linkedin.com/in/prakhar-bansal-dev/) · [Email](mailto:prakharb56@gmail.com)
