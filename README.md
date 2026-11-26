@@ -30,15 +30,15 @@ prakhar = {
 
 ### What I've been building
 
-**Thrive**: a decision engine that tells marketers what to change in their campaigns, and explains why. I built it on my own, so I own every bug in it too. It began as a set of rules. Now an ML model and a small optimizer sit on top, and it goes back to the rules whenever the model isn't confident. I care a lot about that fallback. A system that can say "I don't know" is more useful than a clever one that can't.
+- **Thrive**: a decision engine that tells marketers what to change in their campaigns, and explains why. I built it on my own, so I own every bug in it too. It began as a set of rules. Now an ML model and a small optimizer sit on top, and it goes back to the rules whenever the model isn't confident. I care a lot about that fallback. A system that can say "I don't know" is more useful than a clever one that can't.
 
-**[rightcontent.ai](https://rightcontent.ai)**: give it a URL and it writes posts for Reddit, LinkedIn, Instagram, Amazon and more, each in the style that platform expects. I'm the only engineer and also the designer, so the button colours are my fault as well.
+- **[rightcontent.ai](https://rightcontent.ai)**: give it a URL and it writes posts for Reddit, LinkedIn, Instagram, Amazon and more, each in the style that platform expects. I'm the only engineer and also the designer, so the button colours are my fault as well.
 
-**Ad-platform plumbing**: I've connected seven ad platforms (Meta, Apple Search Ads, Amazon, Reddit, Snapchat, LinkedIn and Bing) into one pipeline. Along the way I formed strong opinions about how ad platforms handle authentication, and I'm happy to share them.
+- **Ad-platform plumbing**: I've connected seven ad platforms (Meta, Apple Search Ads, Amazon, Reddit, Snapchat, LinkedIn and Bing) into one pipeline. Along the way I formed strong opinions about how ad platforms handle authentication, and I'm happy to share them.
 
-**A video factory**: a serverless pipeline that pushes about 1,000 ad videos a day to Meta. It slows itself down before Meta's API makes it.
+- **A video factory**: a serverless pipeline that pushes about 1,000 ad videos a day to Meta. It slows itself down before Meta's API makes it.
 
-**The cloud bill**: I cut our AWS spend by about 30% with no downtime. That's one of my favourite kinds of win.
+- **The cloud bill**: I cut our AWS spend by about 30% with no downtime. That's one of my favourite kinds of win.
 
 ### How I like to work
 
